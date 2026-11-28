@@ -39,5 +39,5 @@
 ## 3. Sơ đồ Use Case tổng quát (Overall Use Case Diagram)
 
 <p align="center">
-  <img src="../diagrams/overall-use-case.png" style="width: 100%; max-width: none; height: auto;" alt="Sơ đồ Use-Case tổng quát">
+  <img src="../diagrams/overall-use-case.drawio.svg" style="width: 100%; max-width: none; height: auto;" alt="Sơ đồ Use-Case tổng quát">
 </p>

@@ -4,7 +4,7 @@
 
 ## 1.  use-case Đặt đơn hàng 
 <p align="center">
-  <img src="../diagrams/UseCaseDatHang.drawio.svg" style="width: 100%; max-width: none; height: auto;" alt="Sơ đồ Use-Case đăt đơn hàng">
+  <img src="../diagrams/order-use-case.drawio.svg" style="width: 100%; max-width: none; height: auto;" alt="Sơ đồ Use-Case đăt đơn hàng">
 </p>
 
 |  **Thuộc tính** | **Nội dung mô tả chi tiết** |
@@ -26,7 +26,7 @@
 ## 2.Use-case Thanh toán đơn hàng
 
 <p align="center">
-  <img src="../diagrams/UseCaseThanhToan.drawio.svg" style="width: 100%; max-width: none; height: auto;" alt="Sơ đồ Use-Case đăt đơn hàng">
+  <img src="../diagrams/payment-use-case.drawio.svg" style="width: 100%; max-width: none; height: auto;" alt="Sơ đồ Use-Case đăt đơn hàng">
 </p>
 
 | **Thuộc tính** | **Nội dung mô tả chi tiết** |
