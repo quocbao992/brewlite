@@ -514,6 +514,7 @@ export const OrderHistoryPage = ({ onNavigate }) => {
           onClick={() => setOrderToCancel(null)}
         >
           <div
+            className="brew-aurora-modal"
             style={{
               background: '#ffffff',
               borderRadius: '16px',
@@ -601,6 +602,7 @@ export const OrderHistoryPage = ({ onNavigate }) => {
           onClick={() => setSelectedOrderDetail(null)}
         >
           <div
+            className="brew-aurora-modal"
             style={{
               background: '#ffffff',
               borderRadius: '16px',
@@ -809,6 +811,7 @@ export const OrderHistoryPage = ({ onNavigate }) => {
           onClick={() => setPaymentModalOrder(null)}
         >
           <div
+            className="brew-aurora-modal"
             style={{
               background: '#ffffff',
               borderRadius: '16px',

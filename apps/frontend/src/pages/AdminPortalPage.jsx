@@ -887,7 +887,7 @@ export const AdminPortalPage = ({ activeTab = 'dashboard', onNavigate }) => {
     : '';
 
   return (
-    <div style={{ padding: '28px 36px', minHeight: '100vh', background: '#f8fafc' }}>
+    <div style={{ padding: '28px 36px', minHeight: '100vh', background: 'transparent' }}>
       {message.text && (
         <div
           style={{

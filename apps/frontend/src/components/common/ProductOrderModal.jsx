@@ -117,6 +117,7 @@ export const ProductOrderModal = ({ product, isOpen, onClose, onNavigate }) => {
       onClick={onClose}
     >
       <div
+        className="brew-aurora-modal"
         style={{
           background: 'var(--color-surface, #ffffff)',
           borderRadius: '16px',

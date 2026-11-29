@@ -25,6 +25,10 @@ export const CustomerBottomDock = ({ currentTab, onNavigate }) => {
     prevItemsRef.current = totalItems;
   }, [totalItems]);
 
+  if (!isAuthenticated || !user) {
+    return null;
+  }
+
   return (
     <div className="customer-bottom-dock" role="navigation" aria-label="Thanh điều hướng người dùng">
       {/* 1. Trang chủ */}

@@ -102,10 +102,20 @@ export const MenuPage = ({ onNavigate }) => {
     loadProducts(productName);
   };
 
-  // Lọc danh sách gợi ý khi người dùng bắt đầu gõ chữ (>= 1 ký tự)
-  const suggestions = keyword.trim().length >= 1
+  const normalizeVietnamese = (str = '') =>
+    String(str)
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .replace(/Đ/g, 'D')
+      .toLowerCase()
+      .trim();
+
+  // Lọc danh sách gợi ý khi người dùng bắt đầu gõ chữ (>= 1 ký tự), không phân biệt dấu
+  const normalizedKeyword = normalizeVietnamese(keyword);
+  const suggestions = normalizedKeyword.length >= 1
     ? allProducts.filter((p) =>
-        (p.name || '').toLowerCase().includes(keyword.trim().toLowerCase())
+        normalizeVietnamese(p.name || '').includes(normalizedKeyword)
       ).slice(0, 5)
     : [];
 

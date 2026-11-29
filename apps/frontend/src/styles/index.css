@@ -5,7 +5,7 @@
   --color-primary-light: #d4a373;
   --color-accent: #c17838;
   --color-accent-hover: #a86228;
-  --color-bg: #fbf9f6;
+  --color-bg: #fcfaf7;
   --color-surface: #ffffff;
   --color-surface-muted: #f3efe9;
   --color-text-main: #2b221b;
@@ -36,6 +36,10 @@
 body {
   font-family: var(--font-family);
   background-color: var(--color-bg);
+  background-image:
+    radial-gradient(ellipse 62% 55% at 4% 6%, rgba(212, 163, 115, 0.44) 0%, rgba(212, 163, 115, 0.14) 46%, rgba(212, 163, 115, 0) 78%),
+    radial-gradient(ellipse 60% 55% at 96% 92%, rgba(193, 120, 56, 0.30) 0%, rgba(193, 120, 56, 0.10) 46%, rgba(193, 120, 56, 0) 78%);
+  background-attachment: fixed;
   color: var(--color-text-main);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -246,7 +250,7 @@ button {
 
 .hero {
   padding: 60px 0;
-  background: linear-gradient(180deg, #f6f0ea 0%, var(--color-bg) 100%);
+  background: transparent;
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -1113,6 +1117,16 @@ button {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-color: #f8fafc;
+  background-color: transparent;
+}
+
+.brew-aurora-modal,
+div[style*="inset: 0"] > div {
+  background-color: #ffffff !important;
+  background-image:
+    radial-gradient(ellipse 72% 58% at 0% 0%, rgba(212, 163, 115, 0.28) 0%, rgba(212, 163, 115, 0) 68%),
+    radial-gradient(ellipse 68% 56% at 100% 100%, rgba(193, 120, 56, 0.20) 0%, rgba(193, 120, 56, 0) 68%) !important;
+  border-color: #e6d5c3 !important;
+  box-shadow: 0 22px 48px rgba(99, 62, 26, 0.18) !important;
 }
 

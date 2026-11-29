@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { CartProvider } from './context/CartContext';
 import Navbar from './components/common/Navbar';
-import Footer from './components/common/Footer';
 import CustomerBottomDock from './components/common/CustomerBottomDock';
 import AdminLeftSidebar from './components/common/AdminLeftSidebar';
 import ErrorBoundary from './components/common/ErrorBoundary';
@@ -29,7 +28,7 @@ const MainApp = () => {
   const [currentTab, setCurrentTab] = useState('home');
   const [adminSubTab, setAdminSubTab] = useState('dashboard');
   const [authNotice, setAuthNotice] = useState('');
-  const { isAuthenticated, isAdmin, isBarista, canAccessAdminPortal } = useAuth();
+  const { isAuthenticated, user, isAdmin, isBarista, canAccessAdminPortal } = useAuth();
 
   const handleNavigate = (tab) => {
     const isLoggedIn = isAuthenticated || authService.isAuthenticated();
@@ -62,7 +61,7 @@ const MainApp = () => {
   if (currentTab === 'admin' && canAccessAdminPortal) {
     const activeSubTab = isBarista ? 'orders' : adminSubTab;
     return (
-      <div style={{ display: 'flex', minHeight: '100vh', background: '#f8fafc' }}>
+      <div style={{ display: 'flex', minHeight: '100vh', background: 'transparent' }}>
         <AdminLeftSidebar
           adminTab={activeSubTab}
           onSelectTab={(tab) => {
@@ -117,12 +116,11 @@ const MainApp = () => {
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <Navbar currentTab={currentTab} onNavigate={handleNavigate} />
-      <main style={{ flex: 1 }} className="page-has-bottom-dock">
+      <main style={{ flex: 1 }} className={isAuthenticated && user ? 'page-has-bottom-dock' : ''}>
         <ErrorBoundary>
           {renderContent()}
         </ErrorBoundary>
       </main>
-      <Footer />
       <CustomerBottomDock currentTab={currentTab} onNavigate={handleNavigate} />
     </div>
   );

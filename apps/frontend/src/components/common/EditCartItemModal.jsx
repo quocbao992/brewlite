@@ -117,6 +117,7 @@ export const EditCartItemModal = ({ item, isOpen, onClose, onSave }) => {
       onClick={onClose}
     >
       <div
+        className="brew-aurora-modal"
         style={{
           background: '#ffffff',
           borderRadius: '16px',

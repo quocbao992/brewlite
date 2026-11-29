@@ -144,6 +144,7 @@ export const OtpVerificationModal = ({
       }}
     >
       <div
+        className="brew-aurora-modal"
         style={{
           width: '100%',
           maxWidth: '420px',

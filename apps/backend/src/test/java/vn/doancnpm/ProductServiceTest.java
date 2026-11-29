@@ -1033,6 +1033,36 @@ class ProductServiceTest {
 
       assertThat(result).extracting("content", InstanceOfAssertFactories.LIST).isEmpty();
     }
+
+    @Test
+    @DisplayName("Tìm kiếm không dấu vẫn khớp tên món tiếng Việt có dấu (kể cả đ/Đ)")
+    void search_AccentInsensitiveVietnamese_MatchesDiacriticsAndStrokeD() {
+      Product coffee = Product.builder()
+          .id(201L)
+          .category(otherCategory)
+          .name("Cà Phê Đen Đá Đậm Vị")
+          .unitPrice(new BigDecimal("25000"))
+          .status(true)
+          .build();
+      Product tea = Product.builder()
+          .id(202L)
+          .category(category)
+          .name("Trà Đào Cam Sả")
+          .unitPrice(new BigDecimal("39000"))
+          .status(true)
+          .build();
+
+      when(productRepository.search(eq(null), eq("den da"), eq(true), any(Pageable.class)))
+          .thenReturn(new PageImpl<>(Collections.emptyList()));
+      when(productRepository.search(eq(null), eq(null), eq(true), any(Pageable.class)))
+          .thenReturn(new PageImpl<>(List.of(coffee, tea)));
+
+      PageResponse<ProductResponse> result = productService.search(null, "den da", true, 0, 10);
+
+      assertThat(result.getTotalElements()).isEqualTo(1);
+      assertThat(result.getContent()).hasSize(1);
+      assertThat(result.getContent().get(0).getName()).isEqualTo("Cà Phê Đen Đá Đậm Vị");
+    }
   }
 
   // ==========================================

@@ -1,7 +1,10 @@
 package vn.doancnpm.service.implement;
 
 import java.math.BigDecimal;
+import java.text.Normalizer;
 import java.util.List;
+import java.util.Locale;
+import java.util.regex.Pattern;
 
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -230,6 +233,22 @@ public class IProductService implements ProductService {
         return convertToResponse(findProductOrThrow(productId));
     }
 
+    private static final Pattern DIACRITICS_PATTERN =
+            Pattern.compile("\\p{InCombiningDiacriticalMarks}+");
+
+    private String normalizeVietnamese(String input) {
+        if (input == null) {
+            return "";
+        }
+        String normalized = Normalizer.normalize(input, Normalizer.Form.NFD);
+        return DIACRITICS_PATTERN.matcher(normalized)
+                .replaceAll("")
+                .replace('đ', 'd')
+                .replace('Đ', 'D')
+                .toLowerCase(Locale.ROOT)
+                .trim();
+    }
+
     @Override
     public PageResponse<ProductResponse> search(Long categoryId, String keyword, Boolean status,
                                                 int page, int size) {
@@ -237,11 +256,35 @@ public class IProductService implements ProductService {
         int safeSize = (size <= 0) ? DEFAULT_PAGE_SIZE : Math.min(size, MAX_PAGE_SIZE);
         Pageable pageable = PageRequest.of(safePage, safeSize, Sort.by("id").ascending());
 
-        String key = (keyword == null || keyword.trim().isEmpty())
+        String trimmedKeyword = (keyword == null || keyword.trim().isEmpty())
                 ? null
-                : keyword.trim().replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_");
+                : keyword.trim();
+        String key = (trimmedKeyword == null)
+                ? null
+                : trimmedKeyword.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_");
 
         Page<Product> result = productRepository.search(categoryId, key, status, pageable);
+
+        if (trimmedKeyword != null) {
+            Pageable fullScope = PageRequest.of(0, Integer.MAX_VALUE, Sort.by("id").ascending());
+            Page<Product> allInScope = productRepository.search(categoryId, null, status, fullScope);
+            if (allInScope != null && allInScope.hasContent()) {
+                String normalizedQuery = normalizeVietnamese(trimmedKeyword);
+                List<Product> matched = allInScope.getContent().stream()
+                        .filter(p -> normalizeVietnamese(p.getName()).contains(normalizedQuery))
+                        .toList();
+                int totalElements = matched.size();
+                int totalPages = (int) Math.ceil((double) totalElements / safeSize);
+                int fromIndex = Math.min(safePage * safeSize, totalElements);
+                int toIndex = Math.min(fromIndex + safeSize, totalElements);
+                return new PageResponse<>(
+                        convertToResponses(matched.subList(fromIndex, toIndex)),
+                        safePage,
+                        safeSize,
+                        totalElements,
+                        totalPages);
+            }
+        }
 
         return new PageResponse<>(
                 convertToResponses(result.getContent()),

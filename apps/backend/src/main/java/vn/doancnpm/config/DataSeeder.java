@@ -96,23 +96,23 @@ public class DataSeeder implements CommandLineRunner {
     private void seedCategories() {
         if (categoryRepository.count() == 0) {
             categoryRepository
-                    .save(Category.builder().name("Ca Phe Truyen Thong").displayOrder(1L).status(true).build());
+                    .save(Category.builder().name("Cà Phê Truyền Thống").displayOrder(1L).status(true).build());
             categoryRepository
-                    .save(Category.builder().name("Espresso & Ca Phe Y").displayOrder(2L).status(true).build());
+                    .save(Category.builder().name("Espresso & Cà Phê Ý").displayOrder(2L).status(true).build());
             categoryRepository
-                    .save(Category.builder().name("Cold Brew Dac Biet").displayOrder(3L).status(true).build());
-            categoryRepository.save(Category.builder().name("Tra Trai Cay").displayOrder(4L).status(true).build());
-            categoryRepository.save(Category.builder().name("Banh Ngot An Kem").displayOrder(5L).status(true).build());
+                    .save(Category.builder().name("Cold Brew Đặc Biệt").displayOrder(3L).status(true).build());
+            categoryRepository.save(Category.builder().name("Trà Trái Cây").displayOrder(4L).status(true).build());
+            categoryRepository.save(Category.builder().name("Bánh Ngọt Ăn Kèm").displayOrder(5L).status(true).build());
             log.info("Da khoi tao danh muc.");
         }
     }
 
     private void seedToppings() {
         if (toppingRepository.count() == 0) {
-            seedTopping("Tran Chau Trang", 10000, 200);
-            seedTopping("Thach Ca Phe", 10000, 200);
-            seedTopping("Kem Cheese Beo", 15000, 200);
-            seedTopping("Sot Caramel", 8000, 200);
+            seedTopping("Trân Châu Trắng", 10000, 200);
+            seedTopping("Thạch Cà Phê", 10000, 200);
+            seedTopping("Kem Cheese Béo", 15000, 200);
+            seedTopping("Sốt Caramel", 8000, 200);
             log.info("Da khoi tao toppings.");
         }
     }
@@ -163,14 +163,14 @@ public class DataSeeder implements CommandLineRunner {
         Category catTea = categories.size() > 3 ? categories.get(3) : catTrad;
         Category catPastry = categories.size() > 4 ? categories.get(4) : catTrad;
 
-        seedProductIfMissing("Ca Phe Sua Da Sai Gon", catTrad, 29000, 100, "cf-sua-da.jpg");
-        seedProductIfMissing("Ca Phe Den Da Dam Vi", catTrad, 25000, 100, "cf-den-da.jpg");
-        seedProductIfMissing("Bac Xiu Kem Sua 3 Tang", catTrad, 35000, 100, "bac-xiu.jpg");
-        seedProductIfMissing("Caffe Latte Thom Beo", catMachine, 45000, 80, "caffe-latte.jpg");
+        seedProductIfMissing("Cà Phê Sữa Đá Sài Gòn", catTrad, 29000, 100, "cf-sua-da.jpg");
+        seedProductIfMissing("Cà Phê Đen Đá Đậm Vị", catTrad, 25000, 100, "cf-den-da.jpg");
+        seedProductIfMissing("Bạc Xỉu Kem Sữa 3 Tầng", catTrad, 35000, 100, "bac-xiu.jpg");
+        seedProductIfMissing("Caffe Latte Thơm Béo", catMachine, 45000, 80, "caffe-latte.jpg");
         seedProductIfMissing("Caramel Macchiato", catMachine, 49000, 80, "caramel-macchiato.jpg");
-        seedProductIfMissing("Cold Brew Cam Sa Mat Lanh", catColdBrew, 48000, 60, "cold-brew.jpg");
-        seedProductIfMissing("Tra Dao Cam Sa Tuoi Mat", catTea, 39000, 90, "tra-dao.jpg");
-        seedProductIfMissing("Banh Sung Bo Croissant Bo Phap", catPastry, 32000, 50, "croissant.jpg");
+        seedProductIfMissing("Cold Brew Cam Sả Mát Lạnh", catColdBrew, 48000, 60, "cold-brew.jpg");
+        seedProductIfMissing("Trà Đào Cam Sả Tươi Mát", catTea, 39000, 90, "tra-dao.jpg");
+        seedProductIfMissing("Bánh Sừng Bò Croissant Bơ Pháp", catPastry, 32000, 50, "croissant.jpg");
         log.info("Da khoi tao san pham.");
     }
 
