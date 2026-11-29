@@ -1,239 +1,1076 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<mxfile host="app.diagrams.net">
-  <diagram name="Page-1" id="UIiKQijlpT5ZggykxCyr">
-    <mxGraphModel dx="2444" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Quản lý" vertex="1">
-          <mxGeometry height="46.299212598425186" width="28.741258741258743" x="862.0629370629372" y="80" as="geometry" />
-        </mxCell>
-        <mxCell id="3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Khách hàng&amp;nbsp;" vertex="1">
-          <mxGeometry height="46.299212598425186" width="28.741258741258743" x="177.06293706293707" y="566.1417322834644" as="geometry" />
-        </mxCell>
-        <mxCell id="4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="NV Pha chế&amp;nbsp;" vertex="1">
-          <mxGeometry height="46.299212598425186" width="28.741258741258743" x="1451.2587412587413" y="635.5905511811022" as="geometry" />
-        </mxCell>
-        <mxCell id="5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Cổng thanh toán" vertex="1">
-          <mxGeometry height="46.299212598425186" width="28.741258741258743" x="320.7692307692307" y="1013.7007874015745" as="geometry" />
-        </mxCell>
-        <mxCell id="6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="" vertex="1">
-          <mxGeometry height="810.2362204724409" width="843.076923076923" x="454.89510489510496" y="195.74803149606296" as="geometry" />
-        </mxCell>
-        <mxCell id="7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem menu" vertex="1">
-          <mxGeometry height="38.582677165354326" width="129.11457772996232" x="485.9946207638515" y="512.1259842519685" as="geometry" />
-        </mxCell>
-        <mxCell id="8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Tìm kiếm món&amp;nbsp;&amp;nbsp;" vertex="1">
-          <mxGeometry height="38.582677165354326" width="129.11457772996232" x="490.2004249596557" y="442.67716535433067" as="geometry" />
-        </mxCell>
-        <mxCell id="9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Tìm kiếm theo danh mục&amp;nbsp;" vertex="1">
-          <mxGeometry height="38.579746835443046" width="186.81696078431375" x="703.9890196078433" y="404.0904834047642" as="geometry" />
-        </mxCell>
-        <mxCell id="10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Tìm kiếm bằng tên" vertex="1">
-          <mxGeometry height="38.579746835443046" width="206.9371568627451" x="781.5686274509804" y="473.5464327718529" as="geometry" />
-        </mxCell>
-        <mxCell id="11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Đăng ký/Đăng nhập&amp;nbsp;" vertex="1">
-          <mxGeometry height="38.579746835443046" width="194.62058823529415" x="795" y="677.4732682148908" as="geometry" />
-        </mxCell>
-        <mxCell id="12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Tạo đơn hàng&amp;nbsp;" vertex="1">
-          <mxGeometry height="38.582677165354326" width="129.11457772996232" x="485.9946207638515" y="681.8897637795275" as="geometry" />
-        </mxCell>
-        <mxCell id="13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quản lý giỏ hàng" vertex="1">
-          <mxGeometry height="38.582677165354326" width="129.11457772996232" x="485.9946207638515" y="589.2913385826771" as="geometry" />
-        </mxCell>
-        <mxCell id="14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xác nhận đơn hàng&amp;nbsp;" vertex="1">
-          <mxGeometry height="38.579746835443046" width="206.9371568627451" x="636.9127450980393" y="944.2565593541315" as="geometry" />
-        </mxCell>
-        <mxCell id="15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Cập nhật trạng thái pha chế&amp;nbsp;" vertex="1">
-          <mxGeometry height="89.18" width="194.62058823529415" x="1021.694705882353" y="681.8894707465365" as="geometry" />
-        </mxCell>
-        <mxCell id="16" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Giảm giá&amp;nbsp;" vertex="1">
-          <mxGeometry height="38.582677165354326" width="129.11457772996232" x="781.5634109630943" y="762.2818997308879" as="geometry" />
-        </mxCell>
-        <mxCell id="17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem lịch sử đặt hàng" vertex="1">
-          <mxGeometry height="77.15949367088609" width="161.67343137254906" x="473.9230392156863" y="340.5021289743845" as="geometry" />
-        </mxCell>
-        <mxCell id="18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Tra cứu đơn hàng&amp;nbsp;" vertex="1">
-          <mxGeometry height="41.87763779527558" width="139.8741258741259" x="687.5507102701221" y="340.5075989235522" as="geometry" />
-        </mxCell>
-        <mxCell id="19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Thanh toán&amp;nbsp;" vertex="1">
-          <mxGeometry height="41.87763779527558" width="139.8741258741259" x="485.99314685314687" y="817.4924409448817" as="geometry" />
-        </mxCell>
-        <mxCell id="20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Chỉnh sửa giỏ hàng&amp;nbsp;" vertex="1">
-          <mxGeometry height="41.87949367088608" width="186.81696078431375" x="703.9890196078433" y="604.7299770756504" as="geometry" />
-        </mxCell>
-        <mxCell id="21" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Thêm món vào giỏ hàng&amp;nbsp;" vertex="1">
-          <mxGeometry height="41.87949367088608" width="206.9371568627451" x="703.9890196078433" y="547.418584670587" as="geometry" />
-        </mxCell>
-        <mxCell id="22" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;Chọn ZaloPay/Momo/Stripe&lt;/div&gt;" vertex="1">
-          <mxGeometry height="38.579746835443046" width="265.6188235294118" x="703.9890196078433" y="859.3687112528655" as="geometry" />
-        </mxCell>
-        <mxCell id="23" edge="1" parent="1" source="3" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="617.7622377622376" y="643.307086614173" as="sourcePoint" />
-            <mxPoint x="665.6643356643357" y="604.7244094488187" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="24" edge="1" parent="1" source="3" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="7" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="617.7622377622376" y="643.307086614173" as="sourcePoint" />
-            <mxPoint x="665.6643356643357" y="604.7244094488187" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="25" edge="1" parent="1" source="3" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="13" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="617.7622377622376" y="643.307086614173" as="sourcePoint" />
-            <mxPoint x="665.6643356643357" y="604.7244094488187" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="26" edge="1" parent="1" source="3" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="12" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="617.7622377622376" y="728.1889763779526" as="sourcePoint" />
-            <mxPoint x="665.6643356643357" y="689.6062992125983" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="27" edge="1" parent="1" source="11" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="3" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="617.7622377622376" y="728.1889763779526" as="sourcePoint" />
-            <mxPoint x="665.6643356643357" y="689.6062992125983" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="28" edge="1" parent="1" source="19" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="3" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="617.7622377622376" y="820.787401574803" as="sourcePoint" />
-            <mxPoint x="665.6643356643357" y="782.2047244094487" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="29" edge="1" parent="1" source="9" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.804;entryY=0.082;entryDx=0;entryDy=0;entryPerimeter=0;" target="8" value="&amp;lt;&amp;lt;Extend&amp;gt;&amp;gt;">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="771.0489510489509" y="581.5748031496062" as="sourcePoint" />
-            <mxPoint x="924.3356643356645" y="581.5748031496062" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="30" edge="1" parent="1" source="10" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="8" value="&amp;lt;&amp;lt;Extend&amp;gt;&amp;gt;">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="771.0489510489509" y="581.5748031496062" as="sourcePoint" />
-            <mxPoint x="924.3356643356645" y="581.5748031496062" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="31" edge="1" parent="1" source="22" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="19" value="">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="838.111888111888" y="789.9212598425195" as="sourcePoint" />
-            <mxPoint x="991.3986013986015" y="789.9212598425195" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="32" edge="1" parent="1" source="16" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;entryX=0.979;entryY=0.265;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="19" value="&amp;lt;&amp;lt;Extend&amp;gt;&amp;gt;">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="838.111888111888" y="789.9212598425195" as="sourcePoint" />
-            <mxPoint x="991.3986013986015" y="789.9212598425195" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="33" edge="1" parent="1" source="19" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="5" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="761.4685314685315" y="990.5511811023621" as="sourcePoint" />
-            <mxPoint x="809.3706293706293" y="951.9685039370079" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="34" edge="1" parent="1" source="19" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;entryX=0.066;entryY=0.306;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.652;exitY=0.921;exitDx=0;exitDy=0;exitPerimeter=0;" target="14" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="579.4405594405594" y="859.3700787401573" as="sourcePoint" />
-            <mxPoint x="646.5034965034965" y="905.6692913385824" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="35" edge="1" parent="1" source="19" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.552;entryY=0.998;entryDx=0;entryDy=0;entryPerimeter=0;" target="12" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="234.5454545454545" y="859.3700787401573" as="sourcePoint" />
-            <mxPoint x="339.93006993007" y="859.3700787401573" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="36" edge="1" parent="1" source="12" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="11" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="368.6713286713287" y="789.9212598425195" as="sourcePoint" />
-            <mxPoint x="474.055944055944" y="789.9212598425195" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="37" edge="1" parent="1" source="21" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0.933;entryY=0.24;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="13" value="">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="636.923076923077" y="666.4566929133856" as="sourcePoint" />
-            <mxPoint x="790.2097902097901" y="666.4566929133856" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="38" edge="1" parent="1" source="20" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0.962;entryY=0.673;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="13" value="">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="636.923076923077" y="604.7244094488187" as="sourcePoint" />
-            <mxPoint x="790.2097902097901" y="604.7244094488187" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="39" edge="1" parent="1" source="15" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;" target="4" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1010.5594405594405" y="697.3228346456692" as="sourcePoint" />
-            <mxPoint x="1058.4615384615386" y="658.7401574803148" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="40" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quản lí đơn hàng" vertex="1">
-          <mxGeometry height="46.29569620253165" width="139.87431372549023" x="570.6020588235294" y="242.04314163261233" as="geometry" />
-        </mxCell>
-        <mxCell id="41" edge="1" parent="1" source="3" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" target="17" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="799.7902097902099" y="597.0078740157479" as="sourcePoint" />
-            <mxPoint x="847.6923076923077" y="558.4251968503936" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="42" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quản lí tài khoản" vertex="1">
-          <mxGeometry height="46.299212598425186" width="114.96503496503497" x="751.8881118881119" y="242.04724409448812" as="geometry" />
-        </mxCell>
-        <mxCell id="43" edge="1" parent="1" source="40" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="17" value="Extends">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="838.111888111888" y="504.40944881889754" as="sourcePoint" />
-            <mxPoint x="560.2797202797203" y="326.9291338582677" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="44" edge="1" parent="1" source="40" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.722;exitY=0.971;exitDx=0;exitDy=0;exitPerimeter=0;" target="18" value="Extends">
-          <mxGeometry relative="1" width="160" as="geometry">
-            <mxPoint x="838.111888111888" y="450.3937007874015" as="sourcePoint" />
-            <mxPoint x="991.3986013986015" y="450.3937007874015" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="45" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Xem danh sách đơn cần làm" vertex="1">
-          <mxGeometry height="46.29569620253165" width="206.9371568627451" x="1009.378137254902" y="600.3013694807136" as="geometry" />
-        </mxCell>
-        <mxCell id="46" edge="1" parent="1" source="45" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="4" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1077.6223776223774" y="558.4251968503936" as="sourcePoint" />
-            <mxPoint x="1125.5244755244753" y="519.8425196850393" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="47" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quản lý thông tin&amp;nbsp;" vertex="1">
-          <mxGeometry height="46.29569620253165" width="139.87431372549023" x="933.9206862745099" y="242.04314163261233" as="geometry" />
-        </mxCell>
-        <mxCell id="48" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quản lý doanh thu" vertex="1">
-          <mxGeometry height="46.29569620253165" width="149.15539215686277" x="1115.9426470588237" y="242.04314163261233" as="geometry" />
-        </mxCell>
-        <mxCell id="49" edge="1" parent="1" source="40" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="2" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="981.8181818181816" y="334.64566929133855" as="sourcePoint" />
-            <mxPoint x="1029.72027972028" y="296.0629921259842" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="50" edge="1" parent="1" source="42" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="2" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="981.8181818181816" y="334.64566929133855" as="sourcePoint" />
-            <mxPoint x="1029.72027972028" y="296.0629921259842" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="51" edge="1" parent="1" source="47" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.337;exitY=0.056;exitDx=0;exitDy=0;exitPerimeter=0;" target="2" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1063.2517482517483" y="249.763779527559" as="sourcePoint" />
-            <mxPoint x="1029.72027972028" y="188.0314960629921" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="52" edge="1" parent="1" source="48" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.193;exitY=0.106;exitDx=0;exitDy=0;exitPerimeter=0;" target="2" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1144.6853146853148" y="249.763779527559" as="sourcePoint" />
-            <mxPoint x="1048.8811188811187" y="162.56692913385825" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-</mxfile>
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: transparent; background-color: transparent; color-scheme: light;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1342px" height="1002px" viewBox="0 0 1342 1002" id="ge-svg-FPkp-D7EpVBd1GqxvyA_" content="&lt;mxfile&gt;&lt;diagram name=&quot;Page-1&quot; id=&quot;UIiKQijlpT5ZggykxCyr&quot;&gt;7V1Zc9u6Ff41esXgYMejlzi3095OOum0uX1TLNbiRBI9Mp04/fU94A6SliUIlOVcJzMICS6g8H04K4DM+NX66eN2fr/8PVskqxmji6cZv54xxihX+I+r+VnWAOW0rLnbpouqrq34nP4vqW+sah/TRfLg3Zhn2SpP7/3K22yzSW5zr26+3WY//Nv+m638Vu/nd8mg4vPtfDWs/Xe6yJdVrZKivfBbkt4t66ZB2fLKel7fXf2Uh+V8kf3oVPEPM361zbK8PFo/XSUr1311x5TP3TxztfmybbLJ93mADR+o3vGQ/6x/L37kvTt8XK8ubvNsO+OX35NtnmKP/G3+NVl9yh7SPM02eMvXLM+zdeeGi1V65y7k2T3WLvP1Ck8AD7PHfJVukqsGI4qVZdPf56vHqul/PM4+wOzyYnbBN3hlNbvis8vr6jZsInnqfHT1Ez8m2TrJtz/xlmUHBaEIs5YBk9YIJsFUNPzRQsgM0QJvMHXJy1uqRoxihCpmuS7LqvMqGpsK0nnFrrvmM9r+x4MKgnE4+JnD8delA+ACbpeuc4tjurmbMTVfu/dtvj7ct4+dGh7Q2oOHag8fqRQBAZrje7hQQhwPlzhzuP7+Lzz/tJw7WbisBtLlzbnAJSSQzlXgHlyKSyItlRLAANBaUh0DlzxzuK4KiC5nVroxRfPlfLMsdFs56DavBBRnlGhlGadV6eEEFDjRlGp8joLUQh4PlNoHqG32uFkki6ozfyzTPPl8P791V3+g4eEDgKZAPkcEts/1fVDfGqCEcYVKVmgmBLWDrjWCE9rpPK9jhRTEWAlUlKVVfs9aibgYygGvOJGmju9ZvU/P4iNoSiUv92oxVv6yeUBzrKoZ9OuXZO3snmTzGNTD3BBpmNIarSsuBWdD9gKzBFCYaK2R6Arp6neykcRaoRgCwI0E6SsFYKQZGlaZCOQ1p+7ifxbi4cr187e0kfJFtxfmkrOc+hI/ggaIAI3F4UOpwANplZS+YBGCkfbtnCp9PDb2fLDJl0nmnKBSxq8r0X8hb6OBo60WymDnCU7FCDhGEYOeiULRLThwLT1wNOXEGkuhusHXzoIKQi0KLo5HWokI2rn27s4BnK/1GZSauLjxIkwB7wEFo4qgwQpSoYuBGhR8JAyQ+gq1hgofCc2JRHOWMxwrRtYUPwqJETdyWiRmV2JmqSsNL3r8W+3o3QwubWpL9uL6/mRjxQqCGkQawzh2sYDeWLG+VkGxRRAXpgxauTiGTARM9vLU446OqpvByakCBphdqdIQjez8Ta3mFQ4hYyxe0ogV0xHUPOzlq8cE5LlYCL1LK+1hbnxkzhAJaSz6I8DxStlMBCT2csOjGrVVFMSXRpuTDJOjVInieBVqRcKtr9StEOiQoyFm8fXAIcYo2cvnjonNVVc7dOHJnSLfNkKtcrFLJFP3iZPESZDuYA7VJ0AZEGWFru7oRUZKYYZXkQmSqxgw7eVxx4TpY9oIs3UpwgogzkSblCYXF0Ct4tQKHwCtGEHf31irOTVGxzC5XskxX9Wa47II6T7Ubsh1K8uq4aDzo3ULWkUgrbBcaew2NRIuAYW817xwR5hE/1D5qgVtXRdK4ZYVAs6HBV0RInHk4JjTgpsYgSg4vTO/LaRQjYN9nFypCJQmurWM5Ii04paYToTQ+jrFaCIl1Si0NIWmfzxQtERXEgWZrANtR4Fyei9+GIk9g44vDS0OaA7IovTjJwbQCbFFWFIIYyBC+ISd3EW/WtYCym58ATXfZfjGQqcjrEbQOSaAoqggTvVo1OJoctEI2aix7O/U46IMjPixRvq9BCJ7dYReiKvsBEgKHD6AXopQzgyLMXpO7sJjN6+woctF+h0P79xhO6AKf+U/81X2aY4/4+b3bI2A3XzOt+l9Uj+IFZ1ng42xl3wWJYmCxhaule5eMBlpCUfRBygemUHfJQJOVQvJYjANZAhc9ri9re7iQyw3iws33wTPNtkm8fHz81fJU5p/qa644z9cPeG9P9XF66fOU9c/Oyefkm2KP7jJc+H3bn9+6Z6UL5b1afuq4qx+V/lT8vn2LqkdmRF2vYS9rPTFNlnN8/S735sdAsgdUyeqFj5l6SbvGB2o3NAMZ6g8i9LPnCnBCacoFZQqMv7+20vMqhe2tBi24WiJr+KyLH31WgrwRrv2BUTZdYNGCu41vbUfHcU7HYd01O90fCU6ync6DulYR4Pf+XhyPqp3Po7wkb0hPmpmCHTSM715LpEIaSwpZtFUc6F6rI9ISB1GSBjxBQ5gZE0d8KkzxskdTCrOBrSs2E49tsud9B5S8i1JyF+MkSaQkfadkefCSOMmYdZTLA2dRGdrw0gzlRHV9nQ624YRcicfs/tkU/ClXjGCOpBfLuYPy4KSsI8+P4RPrbImbk6Ox3FqWAithxQd87qr0FkVoOmefXjK8ec3dXfeHU0IZ0jwl8gM6mA2aw2knteKZZ3raWYBAJHdua1hdLZMkIbLWPanGuxsJB6d6+VLB8tXOhmfn5G9LxmSceTqO2nfAmkhjLSM7SLt11V2+81nrSpPb1L3KQVjzpS2tbnzoj0wAfMMR4MT0OQ0ZdnTy5Z0VnBYGUg8C4RboyiUpTykkYjEY4HSUk0uLSmx2vrUY+pF8k1noI4y8k1I0j8TnwPTRb+6dyX3lKan8a60AtJMlJC8RxZr8ffVKw25ahaLH8hIQy1pVp+60m9EAnFLjNy8S7dgrjdtLCIjAzNGuxkZScJSpXqMpeookhIlmUdUHPW7HbeRyOuI7BUHyd50c7t6XCRnIXyltgRdeCltVXo0LDLmnQWboaEEoQhSGY3UqvS5Tl2gwTYzvcVkXA9MR03I9YaYskvLfWMJUjJ/fFhr4sQSRnMCb4PRKNKIFJ2/UzCac7QYOKXKulIf0kREPgems2pwp+Ozn+vaNzZ2mCM3Qlp4s6TlyhClgTNTlv1gaxQjWGhBOpJeHNJGRNYG5rzG5r9FDyagCG3t4MqrEy8QcUqnbt+0wwSULNb/tBs59PJRShEhW60dmPTSxapudKRpWcIhjUSkZGDSi+0MysajpOqpeaVf0Vc7X07unkYSiZOnmqvCA/Netbcac7JKmAKPEV4Y0m/M1Xq9UAFQcGa4bV0ony1Wk3oPqUKQhVESqDREKJDclGVvjpZ0m/LU2V4QvSXk8TgpTr6mY2wdc3fB2dg6p+IVARsfSYWCljLJoXZQh8trmsVmve15pEapTDurND2AmGCE4rMCFGcKmjDgUfuJBeZkjpvLFmirTzQHbkQ5nddcX20taRQJlr0kIUqHzmZY/SDf3pFEoYl6VitKJzqqDYtcNHEyI6re1+UMhEO5Bwt1K7W/LbPuTaGyYfemaACCNLEtV2pPOGjpFmGbJsfhs6AUDh2bgj3Psr2FQ2CeQUxp0MaxPocDvExlPYwjeep8lUT7sDEOjdWyF83cd1BLhVaothoVUlH2li8zZwd3tsaYbFAHpgcmJdKRSoiiAd/LAugoWYDhXJazoqaQqHJtJzIZxszdqdQXGonIzJPvFlLuglBtwvbQ2dy2b4ve1hpHt2qJrsOVz07DdPe6VaBFmtE0ZqsHlqIupQZcWXQcNPRtgyDNExiTFse5rRO6oCEu8VA4nJvbqtFmbOcPa99fecFm3NttRZuJSNQhWpZlb9U0oEvVbWYyUXHyDVOe3X6r3EToUpQ7CqWRNoc41nu13O2VQpt9A8cM1Mje68k3S3kWkkVWbdixDNt2do/eF5aAlPVONEz77gGqakmsYKrew0lP3/2BwcXdZt2+wcWwbHdXskOIIB8KZXZWQtm6vbqg/esH+TgXRHWzIYHmG1BmSeNWMN9EZFaRziqj/lat8USyDJwGX39RTDMhiEwhXH4n4BkRMDB8WtsSMWdiHklAjgqja5pSqSJ4s+dFTaCKEwRNC1OWvimJCo10dscKDKTuZCa606TdXt/2p31GZCYLZKY5O2aC5R4zgf6CzASBcrGdLCx6Ai0SM4UhnQhyb34QKEZkdwplrKgLnrb/v1R5e/v/dPEP/wc=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <style type="text/css">
+        @supports (color: light-dark(#000, #fff)) { #ge-svg-FPkp-D7EpVBd1GqxvyA_ { --ge-adaptive-bg: light-dark(#ffffff, var(--ge-dark-color, #121212)); --ge-adaptive-fg: light-dark(#000000, var(--ge-light-color, #ffffff)); } }
+    </style>
+    <defs/>
+    <g>
+        <g data-cell-id="0">
+            <g data-cell-id="1">
+                <g data-cell-id="2">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="718.43" cy="5.79" rx="7.19" ry="5.79" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 718.43 11.57 L 718.43 30.87 M 718.43 15.43 L 704.06 15.43 M 718.43 15.43 L 732.8 15.43 M 718.43 30.87 L 704.06 46.3 M 718.43 30.87 L 732.8 46.3" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 53px; margin-left: 718px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                Quản lý
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="718" y="65" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    Quản lý
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="3">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="33.43" cy="491.93" rx="7.19" ry="5.79" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 33.43 497.72 L 33.43 517.01 M 33.43 501.57 L 19.06 501.57 M 33.43 501.57 L 47.8 501.57 M 33.43 517.01 L 19.06 532.44 M 33.43 517.01 L 47.8 532.44" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 539px; margin-left: 33px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                Khách hàng
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="33" y="551" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    Khách hàng
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="4">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="1307.63" cy="561.38" rx="7.19" ry="5.79" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 1307.63 567.17 L 1307.63 586.46 M 1307.63 571.02 L 1293.26 571.02 M 1307.63 571.02 L 1322 571.02 M 1307.63 586.46 L 1293.26 601.89 M 1307.63 586.46 L 1322 601.89" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 609px; margin-left: 1308px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                NV Pha chế
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="1308" y="621" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    NV Pha chế
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="177.14" cy="939.49" rx="7.19" ry="5.79" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 177.14 945.28 L 177.14 964.57 M 177.14 949.13 L 162.77 949.13 M 177.14 949.13 L 191.51 949.13 M 177.14 964.57 L 162.77 980 M 177.14 964.57 L 191.51 980" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 987px; margin-left: 177px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                                Cổng thanh toán
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="177" y="999" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    Cổng thanh toán
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="6">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="296.9" y="115.75" width="843.08" height="810.24" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="7">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="392.55" cy="451.42" rx="64.56" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 127px; height: 1px; padding-top: 451px; margin-left: 329px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:127px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:63px;height:35px;shape-outside:polygon(56.05% 0.05%, 51.93% 0.98%, 38.32% 5.75%, 26.47% 11.51%, 16.55% 18.1%, 8.69% 25.34%, 3% 33.09%, 0.05% 41.16%, 0.05% 49.4%, 0.05% 57.64%, 3% 65.72%, 8.69% 73.46%, 16.55% 80.71%, 26.47% 87.3%, 38.32% 93.06%, 51.93% 97.83%, 61.05% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:64px;height:35px;shape-outside:polygon(45% 0.05%, 49.06% 0.98%, 62.45% 5.75%, 74.12% 11.51%, 83.89% 18.1%, 91.62% 25.34%, 97.22% 33.09%, 99.95% 41.16%, 99.95% 49.4%, 99.95% 57.64%, 97.22% 65.72%, 91.62% 73.46%, 83.89% 80.71%, 74.12% 87.3%, 62.45% 93.06%, 49.06% 97.83%, 40.08% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:11px;pointer-events:none;"></div>
+                                                    Xem menu
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="393" y="441" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="393" y="441"></tspan>
+                                    <tspan x="393" y="455"></tspan>
+                                    <tspan x="393" y="469">
+                                        Xem menu
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="8">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="396.76" cy="381.97" rx="64.56" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 127px; height: 1px; padding-top: 382px; margin-left: 333px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:127px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:63px;height:35px;shape-outside:polygon(56.05% 0.05%, 51.93% 0.98%, 38.32% 5.75%, 26.47% 11.51%, 16.55% 18.1%, 8.69% 25.34%, 3% 33.09%, 0.05% 41.16%, 0.05% 49.4%, 0.05% 57.64%, 3% 65.72%, 8.69% 73.46%, 16.55% 80.71%, 26.47% 87.3%, 38.32% 93.06%, 51.93% 97.83%, 61.05% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:64px;height:35px;shape-outside:polygon(45% 0.05%, 49.06% 0.98%, 62.45% 5.75%, 74.12% 11.51%, 83.89% 18.1%, 91.62% 25.34%, 97.22% 33.09%, 99.95% 41.16%, 99.95% 49.4%, 99.95% 57.64%, 97.22% 65.72%, 91.62% 73.46%, 83.89% 80.71%, 74.12% 87.3%, 62.45% 93.06%, 49.06% 97.83%, 40.08% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:4px;pointer-events:none;"></div>
+                                                    Tìm kiếm món
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="397" y="372" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="397" y="372"></tspan>
+                                    <tspan x="397" y="386"></tspan>
+                                    <tspan x="397" y="400">
+                                        Tìm kiếm món
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="9">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="639.4" cy="343.38" rx="93.41" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 185px; height: 1px; padding-top: 343px; margin-left: 547px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:185px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:92px;height:35px;shape-outside:polygon(56.02% 0.05%, 51.94% 0.98%, 38.46% 5.75%, 26.71% 11.51%, 16.88% 18.09%, 9.1% 25.34%, 3.46% 33.09%, 0.05% 41.16%, 0.05% 49.4%, 0.05% 57.64%, 3.46% 65.71%, 9.1% 73.46%, 16.88% 80.7%, 26.71% 87.29%, 38.46% 93.05%, 51.94% 97.82%, 61.01% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:93px;height:35px;shape-outside:polygon(44.38% 0.05%, 48.42% 0.98%, 61.76% 5.75%, 73.38% 11.51%, 83.1% 18.09%, 90.8% 25.34%, 96.38% 33.09%, 99.75% 41.16%, 99.95% 49.4%, 99.75% 57.64%, 96.38% 65.71%, 90.8% 73.46%, 83.1% 80.7%, 73.38% 87.29%, 61.76% 93.05%, 48.42% 97.82%, 39.45% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:4px;pointer-events:none;"></div>
+                                                    Tìm kiếm theo danh mục
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="639" y="333" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="639" y="333"></tspan>
+                                    <tspan x="639" y="347"></tspan>
+                                    <tspan x="639" y="361">
+                                        Tìm kiếm theo danh mục
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="10">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="727.04" cy="412.84" rx="103.47" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 205px; height: 1px; padding-top: 413px; margin-left: 625px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:205px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:102px;height:35px;shape-outside:polygon(56.08% 0.05%, 52% 0.98%, 38.53% 5.75%, 26.8% 11.51%, 16.97% 18.09%, 9.19% 25.34%, 3.57% 33.09%, 0.16% 41.16%, 0.05% 49.4%, 0.16% 57.64%, 3.57% 65.71%, 9.19% 73.46%, 16.97% 80.7%, 26.8% 87.29%, 38.53% 93.05%, 52% 97.82%, 61.06% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:103px;height:35px;shape-outside:polygon(44.41% 0.05%, 48.45% 0.98%, 61.78% 5.75%, 73.4% 11.51%, 83.13% 18.09%, 90.83% 25.34%, 96.41% 33.09%, 99.78% 41.16%, 99.95% 49.4%, 99.78% 57.64%, 96.41% 65.71%, 90.83% 73.46%, 83.13% 80.7%, 73.4% 87.29%, 61.78% 93.05%, 48.45% 97.82%, 39.47% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:11px;pointer-events:none;"></div>
+                                                    Tìm kiếm bằng tên
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="727" y="402" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="727" y="402"></tspan>
+                                    <tspan x="727" y="416"></tspan>
+                                    <tspan x="727" y="430">
+                                        Tìm kiếm bằng tên
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="11">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="734.31" cy="616.76" rx="97.31" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 193px; height: 1px; padding-top: 617px; margin-left: 638px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:193px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:96px;height:35px;shape-outside:polygon(55.97% 0.05%, 51.9% 0.98%, 38.44% 5.75%, 26.71% 11.51%, 16.9% 18.09%, 9.12% 25.34%, 3.5% 33.09%, 0.1% 41.16%, 0.05% 49.4%, 0.1% 57.64%, 3.5% 65.71%, 9.12% 73.46%, 16.9% 80.7%, 26.71% 87.29%, 38.44% 93.05%, 51.9% 97.82%, 60.96% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:97px;height:35px;shape-outside:polygon(44.21% 0.05%, 48.25% 0.98%, 61.57% 5.75%, 73.17% 11.51%, 82.89% 18.09%, 90.58% 25.34%, 96.14% 33.09%, 99.51% 41.16%, 99.95% 49.4%, 99.51% 57.64%, 96.14% 65.71%, 90.58% 73.46%, 82.89% 80.7%, 73.17% 87.29%, 61.57% 93.05%, 48.25% 97.82%, 39.28% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:11px;pointer-events:none;"></div>
+                                                    Đăng ký/Đăng nhập
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="734" y="606" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="734" y="606"></tspan>
+                                    <tspan x="734" y="620"></tspan>
+                                    <tspan x="734" y="634">
+                                        Đăng ký/Đăng nhập
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="12">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="392.55" cy="621.18" rx="64.56" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 127px; height: 1px; padding-top: 621px; margin-left: 329px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:127px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:63px;height:35px;shape-outside:polygon(56.05% 0.05%, 51.93% 0.98%, 38.32% 5.75%, 26.47% 11.51%, 16.55% 18.1%, 8.69% 25.34%, 3% 33.09%, 0.05% 41.16%, 0.05% 49.4%, 0.05% 57.64%, 3% 65.72%, 8.69% 73.46%, 16.55% 80.71%, 26.47% 87.3%, 38.32% 93.06%, 51.93% 97.83%, 61.05% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:64px;height:35px;shape-outside:polygon(45% 0.05%, 49.06% 0.98%, 62.45% 5.75%, 74.12% 11.51%, 83.89% 18.1%, 91.62% 25.34%, 97.22% 33.09%, 99.95% 41.16%, 99.95% 49.4%, 99.95% 57.64%, 97.22% 65.72%, 91.62% 73.46%, 83.89% 80.71%, 74.12% 87.3%, 62.45% 93.06%, 49.06% 97.83%, 40.08% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:4px;pointer-events:none;"></div>
+                                                    Tạo đơn hàng
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="393" y="611" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="393" y="611"></tspan>
+                                    <tspan x="393" y="625"></tspan>
+                                    <tspan x="393" y="639">
+                                        Tạo đơn hàng
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="13">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="392.55" cy="528.58" rx="64.56" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 127px; height: 1px; padding-top: 529px; margin-left: 329px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:127px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:63px;height:35px;shape-outside:polygon(56.05% 0.05%, 51.93% 0.98%, 38.32% 5.75%, 26.47% 11.51%, 16.55% 18.1%, 8.69% 25.34%, 3% 33.09%, 0.05% 41.16%, 0.05% 49.4%, 0.05% 57.64%, 3% 65.72%, 8.69% 73.46%, 16.55% 80.71%, 26.47% 87.3%, 38.32% 93.06%, 51.93% 97.83%, 61.05% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:64px;height:35px;shape-outside:polygon(45% 0.05%, 49.06% 0.98%, 62.45% 5.75%, 74.12% 11.51%, 83.89% 18.1%, 91.62% 25.34%, 97.22% 33.09%, 99.95% 41.16%, 99.95% 49.4%, 99.95% 57.64%, 97.22% 65.72%, 91.62% 73.46%, 83.89% 80.71%, 74.12% 87.3%, 62.45% 93.06%, 49.06% 97.83%, 40.08% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:4px;pointer-events:none;"></div>
+                                                    Quản lý giỏ hàng
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="393" y="518" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="393" y="518"></tspan>
+                                    <tspan x="393" y="532"></tspan>
+                                    <tspan x="393" y="546">
+                                        Quản lý giỏ hàng
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="14">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="582.38" cy="883.55" rx="103.47" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 205px; height: 1px; padding-top: 884px; margin-left: 480px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:205px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:102px;height:35px;shape-outside:polygon(56.08% 0.05%, 52% 0.98%, 38.53% 5.75%, 26.8% 11.51%, 16.97% 18.09%, 9.19% 25.34%, 3.57% 33.09%, 0.16% 41.16%, 0.05% 49.4%, 0.16% 57.64%, 3.57% 65.71%, 9.19% 73.46%, 16.97% 80.7%, 26.8% 87.29%, 38.53% 93.05%, 52% 97.82%, 61.06% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:103px;height:35px;shape-outside:polygon(44.41% 0.05%, 48.45% 0.98%, 61.78% 5.75%, 73.4% 11.51%, 83.13% 18.09%, 90.83% 25.34%, 96.41% 33.09%, 99.78% 41.16%, 99.95% 49.4%, 99.78% 57.64%, 96.41% 65.71%, 90.83% 73.46%, 83.13% 80.7%, 73.4% 87.29%, 61.78% 93.05%, 48.45% 97.82%, 39.47% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:11px;pointer-events:none;"></div>
+                                                    Xác nhận đơn hàng
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="582" y="873" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="582" y="873"></tspan>
+                                    <tspan x="582" y="887"></tspan>
+                                    <tspan x="582" y="901">
+                                        Xác nhận đơn hàng
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="15">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="961.01" cy="646.48" rx="97.31" ry="44.59" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 193px; height: 1px; padding-top: 646px; margin-left: 865px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:193px;height:85px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:96px;height:85px;shape-outside:polygon(71.24% 0.05%, 66.88% 0.58%, 51.9% 4.02%, 38.44% 8.56%, 26.71% 14.04%, 16.9% 20.31%, 9.12% 27.21%, 3.5% 34.58%, 0.1% 42.26%, 0.05% 50.11%, 0.1% 57.95%, 3.5% 65.63%, 9.12% 73%, 16.9% 79.9%, 26.71% 86.17%, 38.44% 91.65%, 51.9% 96.19%, 66.88% 99.63%, 69.66% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:97px;height:85px;shape-outside:polygon(29.1% 0.05%, 33.42% 0.58%, 48.25% 4.02%, 61.57% 8.56%, 73.17% 14.04%, 82.89% 20.31%, 90.58% 27.21%, 96.14% 34.58%, 99.51% 42.26%, 99.95% 50.11%, 99.51% 57.95%, 96.14% 65.63%, 90.58% 73%, 82.89% 79.9%, 73.17% 86.17%, 61.57% 91.65%, 48.25% 96.19%, 33.42% 99.63%, 30.67% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:36px;pointer-events:none;"></div>
+                                                    Cập nhật trạng thái pha chế
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="961" y="636" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="961" y="636"></tspan>
+                                    <tspan x="961" y="650"></tspan>
+                                    <tspan x="961" y="664">
+                                        Cập nhật trạng thái pha chế
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="16">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="688.12" cy="701.57" rx="64.56" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 127px; height: 1px; padding-top: 702px; margin-left: 625px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:127px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:63px;height:35px;shape-outside:polygon(56.05% 0.05%, 51.93% 0.98%, 38.32% 5.75%, 26.47% 11.51%, 16.55% 18.1%, 8.69% 25.34%, 3% 33.09%, 0.05% 41.16%, 0.05% 49.4%, 0.05% 57.64%, 3% 65.72%, 8.69% 73.46%, 16.55% 80.71%, 26.47% 87.3%, 38.32% 93.06%, 51.93% 97.83%, 61.05% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:64px;height:35px;shape-outside:polygon(45% 0.05%, 49.06% 0.98%, 62.45% 5.75%, 74.12% 11.51%, 83.89% 18.1%, 91.62% 25.34%, 97.22% 33.09%, 99.95% 41.16%, 99.95% 49.4%, 99.95% 57.64%, 97.22% 65.72%, 91.62% 73.46%, 83.89% 80.71%, 74.12% 87.3%, 62.45% 93.06%, 49.06% 97.83%, 40.08% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:11px;pointer-events:none;"></div>
+                                                    Giảm giá
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="688" y="691" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="688" y="691"></tspan>
+                                    <tspan x="688" y="705"></tspan>
+                                    <tspan x="688" y="719">
+                                        Giảm giá
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="17">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="396.76" cy="299.08" rx="80.84" ry="38.58" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 160px; height: 1px; padding-top: 299px; margin-left: 317px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:160px;height:73px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:80px;height:73px;shape-outside:polygon(68.08% 0.05%, 66.46% 0.22%, 51.52% 3.68%, 38.11% 8.25%, 26.42% 13.78%, 16.63% 20.09%, 8.88% 27.04%, 3.28% 34.47%, 0.05% 42.21%, 0.05% 50.11%, 0.05% 58.01%, 3.28% 65.75%, 8.88% 73.18%, 16.63% 80.13%, 26.42% 86.44%, 38.11% 91.97%, 51.52% 96.54%, 66.46% 99.95%, 66.47% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:80px;height:73px;shape-outside:polygon(31.51% 0.05%, 33.14% 0.22%, 48.07% 3.68%, 61.49% 8.25%, 73.17% 13.78%, 82.96% 20.09%, 90.71% 27.04%, 96.31% 34.47%, 99.71% 42.21%, 99.95% 50.11%, 99.71% 58.01%, 96.31% 65.75%, 90.71% 73.18%, 82.96% 80.13%, 73.17% 86.44%, 61.49% 91.97%, 48.07% 96.54%, 33.14% 99.95%, 33.13% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:30px;pointer-events:none;"></div>
+                                                    Xem lịch sử đặt hàng
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="397" y="289" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="397" y="289"></tspan>
+                                    <tspan x="397" y="303"></tspan>
+                                    <tspan x="397" y="317">
+                                        Xem lịch sử đặt hàng
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="18">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="599.49" cy="281.45" rx="69.94" ry="20.94" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 281px; margin-left: 531px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:138px;height:38px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:69px;height:38px;shape-outside:polygon(57.43% 0.05%, 51.49% 1.43%, 38.03% 6.2%, 26.3% 11.96%, 16.49% 18.54%, 8.72% 25.79%, 3.09% 33.53%, 0.05% 41.6%, 0.05% 49.84%, 0.05% 58.08%, 3.09% 66.15%, 8.72% 73.89%, 16.49% 81.14%, 26.3% 87.72%, 38.03% 93.48%, 51.49% 98.25%, 58.76% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:69px;height:38px;shape-outside:polygon(42.39% 0.05%, 48.33% 1.43%, 61.79% 6.2%, 73.51% 11.96%, 83.33% 18.54%, 91.1% 25.79%, 96.72% 33.53%, 99.95% 41.6%, 99.95% 49.84%, 99.95% 58.08%, 96.72% 66.15%, 91.1% 73.89%, 83.33% 81.14%, 73.51% 87.72%, 61.79% 93.48%, 48.33% 98.25%, 41.05% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:5px;pointer-events:none;"></div>
+                                                    Tra cứu đơn hàng
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="599" y="271" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="599" y="271"></tspan>
+                                    <tspan x="599" y="285"></tspan>
+                                    <tspan x="599" y="299">
+                                        Tra cứu đơn hàng
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="19">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="397.93" cy="758.43" rx="69.94" ry="20.94" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 758px; margin-left: 329px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:138px;height:38px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:69px;height:38px;shape-outside:polygon(57.43% 0.05%, 51.49% 1.43%, 38.03% 6.2%, 26.3% 11.96%, 16.49% 18.54%, 8.72% 25.79%, 3.09% 33.53%, 0.05% 41.6%, 0.05% 49.84%, 0.05% 58.08%, 3.09% 66.15%, 8.72% 73.89%, 16.49% 81.14%, 26.3% 87.72%, 38.03% 93.48%, 51.49% 98.25%, 58.76% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:69px;height:38px;shape-outside:polygon(42.39% 0.05%, 48.33% 1.43%, 61.79% 6.2%, 73.51% 11.96%, 83.33% 18.54%, 91.1% 25.79%, 96.72% 33.53%, 99.95% 41.6%, 99.95% 49.84%, 99.95% 58.08%, 96.72% 66.15%, 91.1% 73.89%, 83.33% 81.14%, 73.51% 87.72%, 61.79% 93.48%, 48.33% 98.25%, 41.05% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:12px;pointer-events:none;"></div>
+                                                    Thanh toán
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="398" y="748" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="398" y="748"></tspan>
+                                    <tspan x="398" y="762"></tspan>
+                                    <tspan x="398" y="776">
+                                        Thanh toán
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="20">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="639.4" cy="545.67" rx="93.41" ry="20.94" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 185px; height: 1px; padding-top: 546px; margin-left: 547px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:185px;height:38px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:92px;height:38px;shape-outside:polygon(57.89% 0.05%, 51.94% 1.43%, 38.46% 6.2%, 26.71% 11.96%, 16.88% 18.54%, 9.1% 25.79%, 3.46% 33.53%, 0.05% 41.6%, 0.05% 49.84%, 0.05% 58.08%, 3.46% 66.15%, 9.1% 73.89%, 16.88% 81.14%, 26.71% 87.73%, 38.46% 93.48%, 51.94% 98.25%, 59.21% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:93px;height:38px;shape-outside:polygon(42.53% 0.05%, 48.42% 1.43%, 61.76% 6.2%, 73.38% 11.96%, 83.1% 18.54%, 90.8% 25.79%, 96.38% 33.53%, 99.75% 41.6%, 99.95% 49.84%, 99.75% 58.08%, 96.38% 66.15%, 90.8% 73.89%, 83.1% 81.14%, 73.38% 87.73%, 61.76% 93.48%, 48.42% 98.25%, 41.23% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:12px;pointer-events:none;"></div>
+                                                    Chỉnh sửa giỏ hàng
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="639" y="535" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="639" y="535"></tspan>
+                                    <tspan x="639" y="549"></tspan>
+                                    <tspan x="639" y="563">
+                                        Chỉnh sửa giỏ hàng
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="21">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="649.46" cy="488.36" rx="103.47" ry="20.94" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 205px; height: 1px; padding-top: 488px; margin-left: 547px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:205px;height:38px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:102px;height:38px;shape-outside:polygon(57.95% 0.05%, 52% 1.43%, 38.53% 6.2%, 26.8% 11.96%, 16.97% 18.54%, 9.19% 25.79%, 3.57% 33.53%, 0.16% 41.6%, 0.05% 49.84%, 0.16% 58.08%, 3.57% 66.15%, 9.19% 73.89%, 16.97% 81.14%, 26.8% 87.73%, 38.53% 93.48%, 52% 98.25%, 59.26% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:103px;height:38px;shape-outside:polygon(42.56% 0.05%, 48.45% 1.43%, 61.78% 6.2%, 73.4% 11.96%, 83.13% 18.54%, 90.83% 25.79%, 96.41% 33.53%, 99.78% 41.6%, 99.95% 49.84%, 99.78% 58.08%, 96.41% 66.15%, 90.83% 73.89%, 83.13% 81.14%, 73.4% 87.73%, 61.78% 93.48%, 48.45% 98.25%, 41.25% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:12px;pointer-events:none;"></div>
+                                                    Thêm món vào giỏ hàng
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="649" y="478" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="649" y="478"></tspan>
+                                    <tspan x="649" y="492"></tspan>
+                                    <tspan x="649" y="506">
+                                        Thêm món vào giỏ hàng
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="22">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="678.8" cy="798.66" rx="132.81" ry="19.29" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 264px; height: 1px; padding-top: 799px; margin-left: 547px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:264px;height:35px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:132px;height:35px;shape-outside:polygon(55.83% 0.05%, 51.79% 0.98%, 38.43% 5.75%, 26.79% 11.51%, 17.05% 18.09%, 9.33% 25.34%, 3.75% 33.09%, 0.37% 41.16%, 0.05% 49.4%, 0.37% 57.64%, 3.75% 65.71%, 9.33% 73.46%, 17.05% 80.7%, 26.79% 87.29%, 38.43% 93.05%, 51.79% 97.82%, 60.78% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:132px;height:35px;shape-outside:polygon(43.88% 0.05%, 47.92% 0.98%, 61.28% 5.75%, 72.92% 11.51%, 82.66% 18.09%, 90.38% 25.34%, 95.96% 33.09%, 99.34% 41.16%, 99.95% 49.4%, 99.34% 57.64%, 95.96% 65.71%, 90.38% 73.46%, 82.66% 80.7%, 72.92% 87.29%, 61.28% 93.05%, 47.92% 97.82%, 38.93% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:11px;pointer-events:none;"></div>
+                                                    <div>
+                                                        Chọn ZaloPay/Momo/Stripe
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="679" y="781" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="679" y="781"></tspan>
+                                    <tspan x="679" y="795"></tspan>
+                                    <tspan x="679" y="809"></tspan>
+                                    <tspan x="679" y="823">
+                                        Chọn ZaloPay/Momo/Stripe
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="23">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 47.8 501.57 L 332.2 381.97" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="24">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 47.8 501.57 L 327.99 451.42" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="25">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 47.8 501.57 L 327.99 528.58" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="26">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 47.8 501.57 L 327.99 621.18" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="27">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 637 616.76 L 47.8 501.57" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="28">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 327.99 758.43 L 47.8 501.57" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="29">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 545.99 343.38 L 438.2 365.39" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 448.54 356.65 L 437.1 365.62 L 451.14 369.38" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 355px; margin-left: 491px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                &lt;&lt;Extend&gt;&gt;
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="491" y="358" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    &lt;&lt;Extend&gt;&gt;
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="30">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 623.57 412.84 L 463.51 382.39" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 476.4 378.22 L 462.41 382.18 L 473.97 390.99" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 397px; margin-left: 542px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                &lt;&lt;Extend&gt;&gt;
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="542" y="401" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    &lt;&lt;Extend&gt;&gt;
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="31">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 545.99 798.66 L 483.98 766.73" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 468.86 758.94 L 487.87 759.17 L 480.08 774.28 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="32">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 623.56 701.57 L 467.07 747.95" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 476.62 738.35 L 466 748.27 L 480.31 750.81" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 725px; margin-left: 544px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                &lt;&lt;Extend&gt;&gt;
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="544" y="728" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    &lt;&lt;Extend&gt;&gt;
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="33">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 327.99 758.43 L 191.51 949.13" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="34">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 419.19 776.06 L 491.25 874.26" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 478.98 868.53 L 491.91 875.16 L 489.46 860.83" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 826px; margin-left: 456px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                &lt;&lt;include&gt;&gt;
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="456" y="829" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    &lt;&lt;include&gt;&gt;
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="35">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 397.93 737.49 L 399.24 642.63" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 405.57 654.6 L 399.25 641.51 L 392.57 654.42" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 688px; margin-left: 399px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                &lt;&lt;include&gt;&gt;
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="399" y="692" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    &lt;&lt;include&gt;&gt;
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="36">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 457.11 621.18 L 634.76 616.82" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 623.05 623.61 L 635.88 616.79 L 622.73 610.61" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 619px; margin-left: 547px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                &lt;&lt;include&gt;&gt;
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="547" y="622" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    &lt;&lt;include&gt;&gt;
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="37">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 545.99 488.36 L 465.77 513.19" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 449.53 518.22 L 463.25 505.07 L 468.28 521.31 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="38">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 545.99 545.67 L 470.21 537.26" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 453.31 535.38 L 471.15 528.81 L 469.27 545.7 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="39">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1058.32 646.48 L 1293.26 571.02" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="40">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="482.54" cy="185.19" rx="69.94" ry="23.15" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 185px; margin-left: 414px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:138px;height:42px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:69px;height:42px;shape-outside:polygon(59.51% 0.05%, 51.49% 1.93%, 38.03% 6.7%, 26.3% 12.46%, 16.49% 19.05%, 8.72% 26.29%, 3.09% 34.04%, 0.05% 42.11%, 0.05% 50.35%, 0.05% 58.59%, 3.09% 66.67%, 8.72% 74.41%, 16.49% 81.66%, 26.3% 88.24%, 38.03% 94%, 51.49% 98.77%, 56.59% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:69px;height:42px;shape-outside:polygon(40.3% 0.05%, 48.33% 1.93%, 61.79% 6.7%, 73.51% 12.46%, 83.33% 19.05%, 91.1% 26.29%, 96.73% 34.04%, 99.95% 42.11%, 99.95% 50.35%, 99.95% 58.59%, 96.73% 66.67%, 91.1% 74.41%, 83.33% 81.66%, 73.51% 88.24%, 61.79% 94%, 48.33% 98.77%, 43.23% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:14px;pointer-events:none;"></div>
+                                                    Quản lí đơn hàng
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="483" y="175" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="483" y="175"></tspan>
+                                    <tspan x="483" y="189"></tspan>
+                                    <tspan x="483" y="203">
+                                        Quản lí đơn hàng
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="41">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 47.8 501.57 L 315.92 299.08" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="42">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="651.37" cy="185.2" rx="57.48" ry="23.15" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 113px; height: 1px; padding-top: 185px; margin-left: 595px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:113px;height:42px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:56px;height:42px;shape-outside:polygon(59.95% 0.05%, 51.82% 1.93%, 38.19% 6.7%, 26.32% 12.46%, 16.38% 19.05%, 8.51% 26.3%, 2.81% 34.04%, 0.05% 42.12%, 0.05% 50.36%, 0.05% 58.6%, 2.81% 66.67%, 8.51% 74.42%, 16.38% 81.66%, 26.32% 88.25%, 38.19% 94.01%, 51.82% 98.78%, 56.96% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:57px;height:42px;shape-outside:polygon(41.04% 0.05%, 49.03% 1.93%, 62.42% 6.7%, 74.08% 12.46%, 83.85% 19.05%, 91.58% 26.3%, 97.17% 34.04%, 99.95% 42.12%, 99.95% 50.36%, 99.95% 58.6%, 97.17% 66.67%, 91.58% 74.42%, 83.85% 81.66%, 74.08% 88.25%, 62.42% 94.01%, 49.03% 98.78%, 43.98% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:7px;pointer-events:none;"></div>
+                                                    Quản lí tài khoản
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="651" y="175" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="651" y="175"></tspan>
+                                    <tspan x="651" y="189"></tspan>
+                                    <tspan x="651" y="203">
+                                        Quản lí tài khoản
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="43">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 412.6 185.19 L 404.42 242.64" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 402.03 259.47 L 396.01 241.44 L 412.84 243.84 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 223px; margin-left: 407px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                Extends
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="407" y="226" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    Extends
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="44">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 513.59 207 L 525.75 263.73" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 529.32 280.35 L 517.44 265.51 L 534.06 261.95 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 244px; margin-left: 522px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                Extends
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="522" y="247" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    Extends
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="45">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="954.85" cy="543.45" rx="103.47" ry="23.15" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 205px; height: 1px; padding-top: 543px; margin-left: 852px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:205px;height:42px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:102px;height:42px;shape-outside:polygon(60.03% 0.05%, 52% 1.93%, 38.53% 6.7%, 26.8% 12.46%, 16.97% 19.05%, 9.19% 26.29%, 3.57% 34.04%, 0.16% 42.11%, 0.05% 50.35%, 0.16% 58.59%, 3.57% 66.67%, 9.19% 74.41%, 16.97% 81.66%, 26.8% 88.24%, 38.53% 94%, 52% 98.77%, 57.11% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:103px;height:42px;shape-outside:polygon(40.49% 0.05%, 48.45% 1.93%, 61.78% 6.7%, 73.4% 12.46%, 83.13% 19.05%, 90.83% 26.29%, 96.41% 34.04%, 99.78% 42.11%, 99.95% 50.35%, 99.78% 58.59%, 96.41% 66.67%, 90.83% 74.41%, 83.13% 81.66%, 73.4% 88.24%, 61.78% 94%, 48.45% 98.77%, 43.39% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:7px;pointer-events:none;"></div>
+                                                    Xem danh sách đơn cần làm
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="955" y="533" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="955" y="533"></tspan>
+                                    <tspan x="955" y="547"></tspan>
+                                    <tspan x="955" y="561">
+                                        Xem danh sách đơn cần làm
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="46">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1058.32 543.45 L 1293.26 571.02" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="47">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="845.86" cy="185.19" rx="69.94" ry="23.15" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 185px; margin-left: 777px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:138px;height:42px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:69px;height:42px;shape-outside:polygon(59.51% 0.05%, 51.49% 1.93%, 38.03% 6.7%, 26.3% 12.46%, 16.49% 19.05%, 8.72% 26.29%, 3.09% 34.04%, 0.05% 42.11%, 0.05% 50.35%, 0.05% 58.59%, 3.09% 66.67%, 8.72% 74.41%, 16.49% 81.66%, 26.3% 88.24%, 38.03% 94%, 51.49% 98.77%, 56.59% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:69px;height:42px;shape-outside:polygon(40.3% 0.05%, 48.33% 1.93%, 61.79% 6.7%, 73.51% 12.46%, 83.33% 19.05%, 91.1% 26.29%, 96.73% 34.04%, 99.95% 42.11%, 99.95% 50.35%, 99.95% 58.59%, 96.73% 66.67%, 91.1% 74.41%, 83.33% 81.66%, 73.51% 88.24%, 61.79% 94%, 48.33% 98.77%, 43.23% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:14px;pointer-events:none;"></div>
+                                                    Quản lý thông tin
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="846" y="175" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="846" y="175"></tspan>
+                                    <tspan x="846" y="189"></tspan>
+                                    <tspan x="846" y="203">
+                                        Quản lý thông tin
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="48">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="1032.52" cy="185.19" rx="74.58" ry="23.15" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 147px; height: 1px; padding-top: 185px; margin-left: 959px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <div style="float:left;text-decoration:inherit;width:147px;height:42px;">
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:left;width:73px;height:42px;shape-outside:polygon(60.08% 0.05%, 51.98% 1.93%, 38.42% 6.7%, 26.6% 12.46%, 16.71% 19.05%, 8.88% 26.29%, 3.21% 34.04%, 0.05% 42.11%, 0.05% 50.35%, 0.05% 58.59%, 3.21% 66.67%, 8.88% 74.41%, 16.71% 81.66%, 26.6% 88.24%, 38.42% 94%, 51.98% 98.77%, 57.13% 99.95%, 0.05% 99.95%, 0.05% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="float:right;width:74px;height:42px;shape-outside:polygon(40.95% 0.05%, 48.93% 1.93%, 62.31% 6.7%, 73.97% 12.46%, 83.73% 19.05%, 91.45% 26.29%, 97.05% 34.04%, 99.95% 42.11%, 99.95% 50.35%, 99.95% 58.59%, 97.05% 66.67%, 91.45% 74.41%, 83.73% 81.66%, 73.97% 88.24%, 62.31% 94%, 48.93% 98.77%, 43.85% 99.95%, 99.95% 99.95%, 99.95% 0.05%);shape-margin:2px;pointer-events:none;"></div>
+                                                    <div data-shape-inside="1" contenteditable="false" style="height:14px;pointer-events:none;"></div>
+                                                    Quản lý doanh thu
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="1033" y="175" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="1033" y="175"></tspan>
+                                    <tspan x="1033" y="189"></tspan>
+                                    <tspan x="1033" y="203">
+                                        Quản lý doanh thu
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="49">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 482.54 162.04 L 704.06 46.3" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="50">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 651.37 162.05 L 704.06 46.3" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="51">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 823.06 164.64 L 732.8 46.3" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="52">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 986.73 166.95 L 732.8 46.3" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>
