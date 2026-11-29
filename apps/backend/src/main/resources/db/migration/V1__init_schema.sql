@@ -253,6 +253,7 @@ CREATE TABLE `order_items` (
   `product_id` bigint NOT NULL,
   `product_name` varchar(255) NOT NULL,
   `product_image` varchar(255) DEFAULT NULL,
+  `note` varchar(255) DEFAULT NULL,
   PRIMARY KEY (`id`),
   KEY `FKbioxgbv59vetrxe0ejfubep1w` (`order_id`),
   KEY `FKlf6f9q956mt144wiv6p1yko16` (`product_id`),
@@ -261,13 +262,13 @@ CREATE TABLE `order_items` (
 );
 
 INSERT INTO `order_items` VALUES 
-(1,58000.00,2,'M',29000.00,1,2,'Ca Phe Sua Da Sai Gon','cf-sua-da.jpg'),
-(2,35000.00,1,'L',35000.00,1,4,'Bac Xiu Kem Sua 3 Tang','bac-xiu.jpg'),
-(3,90000.00,2,'L',45000.00,2,5,'Caffe Latte Thom Beo','caffe-latte.jpg'),
-(4,25000.00,1,'M',25000.00,3,3,'Ca Phe Den Da Dam Vi','cf-den-da.jpg'),
-(5,29000.00,1,'L',29000.00,3,2,'Ca Phe Sua Da Sai Gon','cf-sua-da.jpg'),
-(6,35000.00,1,'M',35000.00,4,4,'Bac Xiu Kem Sua 3 Tang','bac-xiu.jpg'),
-(7,45000.00,1,'M',45000.00,5,5,'Caffe Latte Thom Beo','caffe-latte.jpg');
+(1,58000.00,2,'M',29000.00,1,2,'Ca Phe Sua Da Sai Gon','cf-sua-da.jpg',NULL),
+(2,35000.00,1,'L',35000.00,1,4,'Bac Xiu Kem Sua 3 Tang','bac-xiu.jpg',NULL),
+(3,90000.00,2,'L',45000.00,2,5,'Caffe Latte Thom Beo','caffe-latte.jpg',NULL),
+(4,25000.00,1,'M',25000.00,3,3,'Ca Phe Den Da Dam Vi','cf-den-da.jpg',NULL),
+(5,29000.00,1,'L',29000.00,3,2,'Ca Phe Sua Da Sai Gon','cf-sua-da.jpg',NULL),
+(6,35000.00,1,'M',35000.00,4,4,'Bac Xiu Kem Sua 3 Tang','bac-xiu.jpg',NULL),
+(7,45000.00,1,'M',45000.00,5,5,'Caffe Latte Thom Beo','caffe-latte.jpg',NULL);
 
 DROP TABLE IF EXISTS `payment`;
 CREATE TABLE `payment` (
